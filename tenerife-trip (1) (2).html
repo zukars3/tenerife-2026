@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tenerife — April 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sand:    #faf6ef;
+  --cream:   #f4ede0;
+  --ink:     #1a1410;
+  --ocean:   #0f4c75;
+  --teal:    #1a7a8a;
+  --coral:   #e05c3a;
+  --gold:    #d4a017;
+  --mist:    #7a9bb5;
+  --white:   #ffffff;
+  --card:    #ffffff;
+  --border:  rgba(15,76,117,0.12);
+  --shadow:  0 4px 24px rgba(15,76,117,0.09);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--sand);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(10,30,50,0.72) 0%, rgba(15,76,117,0.45) 55%, rgba(250,246,239,0) 100%),
+    url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1800&q=80') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 24px;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, transparent, var(--sand));
+}
+
+.hero-badge {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.35);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 8px 22px;
+  border-radius: 40px;
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.2s forwards;
+}
+
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.4s forwards;
+}
+
+.hero h1 span {
+  color: #ffd87a;
+}
+
+.hero-sub {
+  color: rgba(255,255,255,0.82);
+  font-size: 1.05rem;
+  font-weight: 300;
+  margin-top: 22px;
+  letter-spacing: 0.04em;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.6s forwards;
+}
+
+.hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 36px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.8s forwards;
+}
+
+.pill {
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.3);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 30px;
+}
+
+@keyframes fadeUp {
+  from { opacity:0; transform: translateY(22px); }
+  to   { opacity:1; transform: translateY(0); }
+}
+
+/* SECTIONS */
+.section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.section-label {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 800;
+  color: var(--ocean);
+  line-height: 1.15;
+  margin-bottom: 36px;
+}
+
+/* LOGISTICS GRID */
+.logistics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.logi-card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s;
+}
+
+.logi-card:hover { transform: translateY(-3px); }
+
+.logi-icon {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.logi-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mist);
+  margin-bottom: 6px;
+}
+
+.logi-value {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ocean);
+  line-height: 1.3;
+}
+
+.logi-note {
+  font-size: 0.78rem;
+  color: #7a8896;
+  margin-top: 4px;
+}
+
+/* HOTEL CARDS */
+.hotel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+@media (max-width: 620px) { .hotel-grid { grid-template-columns: 1fr; } }
+
+.hotel-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.hotel-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+}
+
+.hotel-card.north::before { background: linear-gradient(90deg, var(--teal), var(--ocean)); }
+.hotel-card.south::before { background: linear-gradient(90deg, var(--coral), var(--gold)); }
+
+.hotel-nights {
+  display: inline-block;
+  background: var(--ocean);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.hotel-card.south .hotel-nights { background: var(--coral); }
+
+.hotel-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ocean);
+  margin-bottom: 6px;
+}
+
+.hotel-dates {
+  font-size: 0.85rem;
+  color: var(--coral);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hotel-desc {
+  font-size: 0.85rem;
+  color: #5a6878;
+  line-height: 1.6;
+}
+
+/* DIVIDER WAVE */
+.wave-divider {
+  width: 100%;
+  background: var(--sand);
+  margin: 0;
+  padding: 0 0 40px;
+  text-align: center;
+}
+
+/* ITINERARY SECTION */
+.itinerary-section {
+  background: var(--cream);
+  padding: 80px 0;
+}
+
+.days-wrapper {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.day-card {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 0;
+  margin-bottom: 20px;
+  background: var(--card);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+.day-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.day-num {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px;
+  font-family: 'Syne', sans-serif;
+  background: var(--ocean);
+  color: white;
+  text-align: center;
+}
+
+.day-num .num {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.day-num .lbl {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.day-num .date-str {
+  font-size: 0.72rem;
+  font-weight: 500;
+  opacity: 0.6;
+  margin-top: 8px;
+}
+
+.day-card:nth-child(2n) .day-num { background: var(--teal); }
+.day-card:nth-child(3n) .day-num { background: var(--coral); }
+.day-card:nth-child(5n) .day-num { background: #1a5276; }
+.day-card:nth-child(7n) .day-num { background: #117a65; }
+
+.day-body {
+  padding: 24px 28px;
+}
+
+.day-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ocean);
+  margin-bottom: 14px;
+}
+
+.day-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.time-block {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.time-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--coral);
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+.time-desc {
+  font-size: 0.88rem;
+  color: #4a5568;
+  line-height: 1.55;
+}
+
+.time-desc strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.day-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+}
+
+.tag-ocean  { background: #dbeafe; color: #1e40af; }
+.tag-sun    { background: #fef3c7; color: #92400e; }
+.tag-party  { background: #fce7f3; color: #9d174d; }
+.tag-nature { background: #d1fae5; color: #065f46; }
+.tag-food   { background: #fee2e2; color: #991b1b; }
+.tag-tip    { background: #f0fdf4; color: #14532d; border: 1px solid #86efac; }
+
+/* TIP BOX */
+.tip-box {
+  background: linear-gradient(135deg, #fff7ed, #fff);
+  border-left: 4px solid var(--coral);
+  border-radius: 0 12px 12px 0;
+  padding: 12px 16px;
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: #5a4020;
+  line-height: 1.5;
+}
+
+.tip-box strong { color: var(--coral); }
+
+/* BUDGET SECTION */
+.budget-section {
+  background: var(--sand);
+  padding: 80px 0;
+}
+
+.budget-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.budget-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+@media (max-width: 620px) { .budget-hero { grid-template-columns: 1fr; } }
+
+.budget-big-card {
+  background: var(--ocean);
+  color: white;
+  border-radius: 24px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.budget-big-card h3 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+
+.budget-big-card .big-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3.8rem;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: #ffd87a;
+}
+
+.budget-big-card .big-sub {
+  font-size: 0.85rem;
+  opacity: 0.65;
+  margin-top: 8px;
+}
+
+.budget-big-card.alt {
+  background: var(--coral);
+}
+
+.budget-table-card {
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.btable-header {
+  background: var(--ocean);
+  color: white;
+  padding: 16px 24px;
+  font-family: 'Syne', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.btable-header.coral { background: var(--coral); }
+.btable-header.teal  { background: var(--teal); }
+
+.btable-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 14px 24px;
+  border-bottom: 1px solid #f0f4f8;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.btable-row:hover { background: #f8fafc; }
+.btable-row:last-child { border-bottom: none; }
+
+.brow-left {
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+.brow-note {
+  font-size: 0.78rem;
+  color: #7a8896;
+  margin-top: 2px;
+}
+
+.brow-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  color: var(--ocean);
+  white-space: nowrap;
+}
+
+.btable-total {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 18px 24px;
+  background: linear-gradient(135deg, #f0f7ff, #e8f4fd);
+  border-top: 2px solid var(--ocean);
+  align-items: center;
+}
+
+.btotal-label {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ocean);
+}
+
+.btotal-amt {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  color: var(--ocean);
+}
+
+/* TIPS SECTION */
+.tips-section {
+  background: var(--ocean);
+  padding: 80px 0;
+  color: white;
+}
+
+.tips-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.tips-section .section-label { color: #ffd87a; }
+.tips-section .section-title { color: white; }
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.tip-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.tip-icon { font-size: 1.6rem; margin-bottom: 12px; }
+
+.tip-card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffd87a;
+}
+
+.tip-card p {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+  background: var(--ink);
+  color: rgba(255,255,255,0.45);
+  text-align: center;
+  padding: 36px 24px;
+  font-size: 0.8rem;
+}
+
+footer span { color: var(--coral); }
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .day-card {
+    grid-template-columns: 70px 1fr;
+  }
+  .day-body { padding: 18px 16px; }
+  .hotel-grid { grid-template-columns: 1fr; }
+}
+
+/* REVEAL */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">9 People · 2 Cars · 7 Nights</div>
+  <h1>Tenerife<br><span>April</span></h1>
+  <p class="hero-sub">18 – 25 April &nbsp;·&nbsp; Group Adventure &nbsp;·&nbsp; Canary Islands</p>
+  <div class="hero-pills">
+    <span class="pill">🌊 Whale Watching</span>
+    <span class="pill">🌋 Mount Teide</span>
+    <span class="pill">🦜 Loro Park</span>
+    <span class="pill">🌊 Siam Park</span>
+    <span class="pill">🌌 Night Sky</span>
+    <span class="pill">🎉 Parties & Clubs</span>
+  </div>
+</section>
+
+<!-- LOGISTICS -->
+<section class="section">
+  <div class="section-label">Overview</div>
+  <div class="section-title">Group Logistics</div>
+
+  <div class="logistics-grid reveal">
+    <div class="logi-card">
+      <div class="logi-icon">✈️</div>
+      <div class="logi-label">Arrival</div>
+      <div class="logi-value">18 April, 13:30</div>
+      <div class="logi-note">Tenerife South Airport (TFS)</div>
+    </div>
+    <div class="logi-card">
+      <div class="logi-icon">🛫</div>
+      <div class="logi-label">Departure</div>
+      <div class="logi-value">25 April, by 13:00</div>
+      <div class="logi-note">Allow 2.5–3 hrs before takeoff</div>
+    </div>
+    <div class="logi-card">
+      <div class="logi-icon">👥</div>
+      <div class="logi-label">Group Size</div>
+      <div class="logi-value">9 People</div>
+      <div class="logi-note">Mixed first-timers & returners</div>
+    </div>
+    <div class="logi-card">
+      <div class="logi-icon">🚗</div>
+      <div class="logi-label">Transport</div>
+      <div class="logi-value">2 Rental Cars</div>
+      <div class="logi-note">Pick up at TFS on arrival</div>
+    </div>
+  </div>
+
+  <div class="hotel-grid reveal" style="transition-delay:0.1s">
+    <div class="hotel-card north">
+      <span class="hotel-nights">3 NIGHTS</span>
+      <div class="hotel-name">Home2Book Spacious Classic<br>Design Apto SC Center</div>
+      <div class="hotel-dates">18 – 21 April · Santa Cruz de Tenerife</div>
+      <div class="hotel-desc">Centrally located in Tenerife's capital, perfect base for exploring the north: Loro Park, Teide approach, and the city itself. Great for evening tapas and the local nightlife scene.</div>
+    </div>
+    <div class="hotel-card south">
+      <span class="hotel-nights">4 NIGHTS</span>
+      <div class="hotel-name">Ona Beverly Hills Heights</div>
+      <div class="hotel-dates">21 – 25 April · Arona, South Tenerife</div>
+      <div class="hotel-desc">Resort-style apartments in the sunny south — steps from Siam Park, Playa de las Américas clubs, Costa Adeje shopping, and whale-watching marinas. Pool on-site, entertainment available nightly.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<div class="itinerary-section">
+<div class="days-wrapper">
+  <div class="section-label">Day by Day</div>
+  <div class="section-title">Full Itinerary</div>
+
+  <!-- DAY 1 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">1</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">18 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Arrival & First Taste of Santa Cruz</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">13:30</div>
+          <div class="time-desc"><strong>Land at TFS (South Airport)</strong> — clear customs, collect luggage, and pick up your two rental cars. The car rental desks are right at TFS.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">~15:00</div>
+          <div class="time-desc"><strong>Drive to Santa Cruz</strong> (~1 hour north via TF-1 motorway) — smooth and scenic. Check into Home2Book. Drop bags and freshen up.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">~17:00</div>
+          <div class="time-desc"><strong>Explore Santa Cruz centre</strong> — stroll around Rambla de Santa Cruz, pop into <strong>Mercado de Nuestra Señora de África</strong> if still open, browse the streets.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">Evening</div>
+          <div class="time-desc"><strong>Tapas dinner</strong> in the centre — Calle Bethencourt Alfonso has excellent bars. Casual, affordable, and the perfect way to kick off the trip together.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-food">🍽️ Tapas night</span>
+        <span class="tag tag-sun">🌆 City explore</span>
+      </div>
+      <div class="tip-box"><strong>Tip:</strong> Fill up the hire cars on the way from the airport — petrol in Tenerife is significantly cheaper than in Latvia or the EU mainland thanks to Canary Islands tax reductions (~€1.40/L vs €1.70+).</div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">2</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">19 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Loro Park — Full Day at the World's #1 Zoo</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">08:30</div>
+          <div class="time-desc"><strong>Early breakfast</strong> at a café near the apartment — get moving early to beat the crowds at the park.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">09:15</div>
+          <div class="time-desc"><strong>Drive to Puerto de la Cruz</strong> (~30 min from Santa Cruz via TF-5). Easy and scenic along the north coast. Parking available at the park.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">09:30</div>
+          <div class="time-desc"><strong>Loro Park opens.</strong> Spend the full day: gorillas, orcas, penguins in their incredible arctic habitat, free-flying parrots, sharks, sea lions. <strong>Don't miss the orca show</strong> — only 2 per day, go to the gate 15 min early.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">14:00</div>
+          <div class="time-desc"><strong>Lunch inside Loro Park</strong> — multiple restaurants on-site, or bring snacks/picnic food to save money.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">16:00</div>
+          <div class="time-desc"><strong>Stroll Puerto de la Cruz town</strong> after the park — beautiful colonial architecture, <strong>Lago Martiánez</strong> open-air sea pools (stunning design by César Manrique), ice cream on the promenade.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">Evening</div>
+          <div class="time-desc"><strong>Dinner in Puerto de la Cruz</strong> before heading back — good restaurant selection around Plaza del Charco.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-nature">🦜 Wildlife</span>
+        <span class="tag tag-sun">☀️ North Coast</span>
+        <span class="tag tag-food">🍦 Promenade</span>
+      </div>
+      <div class="tip-box"><strong>Book online in advance:</strong> Loro Park tickets are ~€38 online vs €47+ at the gate. Big saving for 9 people. Buy tickets the day before at the latest.</div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">3</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">20 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Mount Teide — Volcanic Landscape & Night Sky Photography</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">10:00</div>
+          <div class="time-desc"><strong>Relaxed morning</strong> — sleep in, grab breakfast, no rush. This is a late-night day so pace yourselves.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">12:00</div>
+          <div class="time-desc"><strong>Drive up to Teide</strong> via TF-21 from La Orotava (~1 hour from Santa Cruz). The drive through pine forests and into the volcanic caldera is stunning. No hiking required — the views from the road and parking areas are extraordinary.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">13:00</div>
+          <div class="time-desc"><strong>Roques de García viewpoint</strong> — one of the most dramatic landscapes you'll ever see. Park here and walk the flat 200m to the viewpoints. Easy for everyone. Bring a jacket — it's 2,000+ metres and noticeably cooler.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">15:00</div>
+          <div class="time-desc"><strong>Optional: Cable car</strong> up towards the summit (book ahead at <em>telefericoteide.com</em>) — outstanding views over the clouds. Alternatively, explore the Cañadas del Teide crater floor on foot — completely flat lava fields, alien landscape, very accessible.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">18:00</div>
+          <div class="time-desc"><strong>Picnic / food from a cooler</strong> — plan ahead and bring food/drinks from the supermarket in Santa Cruz, as the on-mountain restaurants are expensive and limited. Watch the sunset from 2,000m.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">21:00</div>
+          <div class="time-desc"><strong>Night sky photography session.</strong> Teide is one of the best stargazing spots in Europe. Virtually zero light pollution at altitude. Set up at Llano de Ucanca or Roques de García. The Milky Way will be clearly visible in April. Bring tripods and warm clothes — it gets cold fast after dark.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">00:30</div>
+          <div class="time-desc"><strong>Drive back to Santa Cruz</strong> — about 1 hour. Late night, but an unforgettable one.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-nature">🌋 Teide Volcano</span>
+        <span class="tag tag-nature">🌌 Stargazing</span>
+        <span class="tag tag-sun">🌅 Sunset Views</span>
+      </div>
+      <div class="tip-box"><strong>Photography tip:</strong> Teide has virtually zero light pollution. Bring wide-angle lenses and set ISO 800–3200 with 15–25 second exposures. The Milky Way core is visible in April from about 22:00 onward. <strong>Warm layers are essential</strong> — it can be 8–12°C at night even in April.</div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">4</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">21 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Whale & Dolphin Watching → Move South</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">Morning</div>
+          <div class="time-desc"><strong>Checkout from Home2Book.</strong> Pack everything into the two cars — big moving day. Have a relaxed breakfast first.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">09:30</div>
+          <div class="time-desc"><strong>Drive to Los Gigantes</strong> (~1.5 hrs from Santa Cruz via TF-1 and TF-47 west). A very scenic approach past the island's dramatic west cliffs. Los Gigantes harbour is the whale watching capital of Tenerife — pilot whales live here year-round.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">11:00</div>
+          <div class="time-desc"><strong>Whale & Dolphin Watching boat trip</strong> — book <strong>Flipper Uno</strong> (fun pirate-themed, paella on board, swing into the sea, 2.5–3 hrs) or <strong>Whale Wise Eco Tours</strong> (marine biologist-led, max 9 people — perfect for your group, exceptional experience). Both depart from Puerto de Los Gigantes.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">14:00</div>
+          <div class="time-desc"><strong>Lunch in Los Gigantes</strong> — waterfront restaurants by the harbour, with views of the giant 800m volcanic cliffs dropping into the Atlantic.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">15:30</div>
+          <div class="time-desc"><strong>Drive to Arona</strong> (~30 min south) and <strong>check in to Ona Beverly Hills Heights.</strong> Settle in, unpack properly for a 4-night stay.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">Evening</div>
+          <div class="time-desc"><strong>First evening in the south</strong> — explore Costa Adeje, walk the promenade, find a great dinner spot. Quieter night after a big day on the water.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-ocean">🐋 Whale Watching</span>
+        <span class="tag tag-ocean">🐬 Dolphins</span>
+        <span class="tag tag-sun">🏖️ South Tenerife</span>
+      </div>
+      <div class="tip-box"><strong>Important:</strong> Book whale watching well in advance — especially Whale Wise (max 9 people, 4.9★ rating). Pilot whale sightings here are nearly guaranteed as they're resident year-round. For non-swimmers: you stay on the boat, it's perfectly comfortable.</div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">5</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">22 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Siam Park — Ranked Best Water Park in the World</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">08:45</div>
+          <div class="time-desc"><strong>Head to Siam Park early</strong> — the park opens at 10:00, but get there before opening to queue at the gate and secure the best sunbeds near the giant wave pool. Reviews strongly recommend arriving at 09:00.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">10:00</div>
+          <div class="time-desc"><strong>Full day at Siam Park</strong> — Thai-themed water park, absolutely world-class. The Tower of Power, Dragon, and Naga Racer are the headline rides. The giant wave pool is exceptional. Lazy river for everyone including those who prefer a relaxed pace.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">13:00</div>
+          <div class="time-desc"><strong>Lunch inside the park</strong> or bring your own food (allowed in the park). On-site restaurants are nice but pricey — the Thai buffet is worth it for the experience.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">17:00</div>
+          <div class="time-desc"><strong>Park closes.</strong> Head back to hotel, shower, recover. Very easy 10-minute drive from Ona Beverly Hills.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">Evening</div>
+          <div class="time-desc"><strong>Chilled dinner near the hotel</strong> — after a big day in the sun and water, keep evening low-key. Plenty of good restaurants in Arona and Costa Adeje nearby.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-ocean">🌊 Water Park</span>
+        <span class="tag tag-sun">☀️ Full Day</span>
+        <span class="tag tag-sun">🏄 Slides & Waves</span>
+      </div>
+      <div class="tip-box"><strong>Book online:</strong> Siam Park tickets are ~€37 online vs €44 at the gate. For 9 people that's a €63 saving. Also no need for fast pass in April — queues are short mid-week.</div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">6</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">23 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Beach, Snorkeling & Shopping — Split the Group</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">Morning</div>
+          <div class="time-desc"><strong>Relaxed start</strong> — this is a flexible day. Head to <strong>Playa del Duque</strong> (10 min drive, upscale golden sand beach) or <strong>Playa de las Américas</strong> for the lively atmosphere.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">11:00</div>
+          <div class="time-desc"><strong>Split activity:</strong><br>
+          🤿 <strong>Swimmers:</strong> Join a snorkeling trip from nearby Playa de la Caleta or El Puertito de Güímar — excellent underwater life, hired gear available on the beach (€20–30/person).<br>
+          🏖️ <strong>Non-swimmers:</strong> Sunbathe, paddleboard (no swimming needed — instructors assist), beachside drinks, shell collecting, reading.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">14:00</div>
+          <div class="time-desc"><strong>Lunch together</strong> — seafood at a chiringuito (beach bar) or grab food at the promenade in Costa Adeje. Fresh grilled fish is exceptional here.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">16:00</div>
+          <div class="time-desc"><strong>Shopping at CC Safari / La Villa</strong> (5 min from Ona hotel) or drive 15 min to <strong>Sambil Tenerife</strong> — major shopping centre with international brands, cosmetics, electronics. Perfect for souvenirs and bargain hunting.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">21:00</div>
+          <div class="time-desc"><strong>First big party night</strong> — Playa de las Américas is 10 minutes away. The <strong>Veronicas Strip</strong> is the main nightlife hub: Tramps, Linekers, and dozens of clubs and bars. Start around 10pm, clubs peak after midnight.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-ocean">🤿 Snorkeling</span>
+        <span class="tag tag-sun">🏖️ Beach</span>
+        <span class="tag tag-party">🛍️ Shopping</span>
+        <span class="tag tag-party">🎉 Night Out</span>
+      </div>
+      <div class="tip-box"><strong>Tip:</strong> Playa del Duque is calm, clean, and upscale — sunbeds available to rent (€6–8 each). No walking required — everything is right there. A beach bar with good food is on-site. Much more relaxed than the busier Américas beaches.</div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">7</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">24 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Masca & Los Gigantes Scenic Drive — Final Night Out</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">Morning</div>
+          <div class="time-desc"><strong>Slow start</strong> — recover from the previous night, late breakfast. Perfect day for a scenic drive that looks dramatic without being physically demanding.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">11:00</div>
+          <div class="time-desc"><strong>Drive to Masca village</strong> (~40 min northwest from Arona). The mountain road to Masca is one of the most spectacular driving routes in Europe — narrow switchbacks through basalt cliffs. Drive to the village viewpoint, take photos, enjoy the scenery. <em>No hiking needed</em> — just the drive itself is extraordinary.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">13:00</div>
+          <div class="time-desc"><strong>Los Gigantes cliffs</strong> — drive 15 min to the seafront promenade for stunning views of the 800m vertical cliffs from sea level. Perfect photo spot. Lunch in Los Gigantes — great seafood restaurants on the waterfront.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">15:30</div>
+          <div class="time-desc"><strong>Drive back south</strong>, stop at <strong>El Corte Inglés Santa Cruz</strong> if anyone needs last-minute shopping, or head back to the hotel area. Relax by the Ona pool in the afternoon.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">19:00</div>
+          <div class="time-desc"><strong>Final group dinner</strong> — make it special. Costa Adeje has some excellent restaurants. Celebrate the last night together properly before the next day's departure.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">22:00</div>
+          <div class="time-desc"><strong>Last big night out</strong> — Playa de las Américas / Veronicas Strip again. The ultimate send-off. Clubs don't get going until midnight — pace yourselves for an early morning the next day.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-nature">🏔️ Masca Drive</span>
+        <span class="tag tag-nature">⛰️ Los Gigantes</span>
+        <span class="tag tag-party">🎉 Final Night</span>
+        <span class="tag tag-food">🍷 Farewell Dinner</span>
+      </div>
+      <div class="tip-box"><strong>Masca road note:</strong> The road to Masca (TF-436) is very narrow — drive carefully and slowly in both cars, especially at switchback corners. It's totally manageable but requires concentration. Don't rush it — the views are worth savouring.</div>
+    </div>
+  </div>
+
+  <!-- DAY 8 -->
+  <div class="day-card">
+    <div class="day-num">
+      <div class="num">8</div>
+      <div class="lbl">Day</div>
+      <div class="date-str">25 Apr</div>
+    </div>
+    <div class="day-body">
+      <div class="day-title">Departure Day</div>
+      <div class="day-blocks">
+        <div class="time-block">
+          <div class="time-label">Morning</div>
+          <div class="time-desc"><strong>Pack and checkout</strong> from Ona Beverly Hills Heights. Have a final coffee and breakfast — hotel buffet if available or a nearby café.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">10:00</div>
+          <div class="time-desc"><strong>Drive to TFS Airport</strong> — only 15–20 minutes from Arona. Return both rental cars at the airport car hire drop-off. Build in buffer time for the return process and checkout queue.</div>
+        </div>
+        <div class="time-block">
+          <div class="time-label">By 13:00</div>
+          <div class="time-desc"><strong>At the airport</strong>, checked in, and through security. Last Tenerife coffees in the terminal. Time to relive the week's highlights.</div>
+        </div>
+      </div>
+      <div class="day-tags">
+        <span class="tag tag-sun">🌅 Last Morning</span>
+        <span class="tag tag-sun">✈️ Homebound</span>
+      </div>
+      <div class="tip-box"><strong>Car return:</strong> Fill up fuel before airport drop-off — fuel at the airport or nearby is always pricier. There's a petrol station on the approach road to TFS. Return the cars with a full tank to avoid charges.</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- BUDGET -->
+<div class="budget-section">
+<div class="budget-inner">
+  <div class="section-label">Money Matters</div>
+  <div class="section-title">Full Group Budget</div>
+
+  <div class="budget-hero reveal">
+    <div class="budget-big-card">
+      <h3>Estimated Total (9 people)</h3>
+      <div class="big-num">~€4,960–5,370</div>
+      <div class="big-sub">Excl. flights, accommodation & transport (already paid)</div>
+    </div>
+    <div class="budget-big-card alt">
+      <h3>Per Person Estimate</h3>
+      <div class="big-num">~€550–600</div>
+      <div class="big-sub">Based on equal split · See breakdown below</div>
+    </div>
+  </div>
+
+  <!-- Activities -->
+  <div class="budget-table-card reveal">
+    <div class="btable-header">🎟️ Activities</div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Loro Park (9 people)
+        <div class="brow-note">~€38/person online — book at loroparque.com</div>
+      </div>
+      <div class="brow-price">€342 total<br><small style="font-size:0.75rem;color:#7a8896">€38/pp</small></div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Siam Park (9 people)
+        <div class="brow-note">~€37/person online — book at siampark.net</div>
+      </div>
+      <div class="brow-price">€333 total<br><small style="font-size:0.75rem;color:#7a8896">€37/pp</small></div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Whale Watching — Flipper Uno (9 people)
+        <div class="brow-note">~€50/person · 2.5 hrs · Paella included · Los Gigantes</div>
+      </div>
+      <div class="brow-price">€450 total<br><small style="font-size:0.75rem;color:#7a8896">€50/pp</small></div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Snorkeling gear + guided trip (5 swimmers)
+        <div class="brow-note">Optional — non-swimmers skip this; beach/paddleboard instead (~€20/pp)</div>
+      </div>
+      <div class="brow-price">€150–200<br><small style="font-size:0.75rem;color:#7a8896">€30–40/swimmer</small></div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Teide Cable Car (optional, 9 people)
+        <div class="brow-note">Not essential for stargazing — you can drive up free. Worth it for the views.</div>
+      </div>
+      <div class="brow-price">~€252<br><small style="font-size:0.75rem;color:#7a8896">€28/pp optional</small></div>
+    </div>
+    <div class="btable-total">
+      <div class="btotal-label">Activities Subtotal</div>
+      <div class="btotal-amt">~€1,275–1,400</div>
+    </div>
+  </div>
+
+  <!-- Food & Drink -->
+  <div class="budget-table-card reveal">
+    <div class="btable-header coral">🍽️ Food & Drinks (9 people, 7 full days)</div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Breakfasts
+        <div class="brow-note">Café coffee + pastry average €5–8/person. Some mornings grab from supermarket</div>
+      </div>
+      <div class="brow-price">~€440</div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Lunches
+        <div class="brow-note">€12–18/person at restaurants. Pack picnic for Teide day (much cheaper)</div>
+      </div>
+      <div class="brow-price">~€850</div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Dinners
+        <div class="brow-note">€18–28/person avg. Tenerife is good value — not mainland Europe prices</div>
+      </div>
+      <div class="brow-price">~€1,350</div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Snacks, beach drinks, ice cream
+        <div class="brow-note">Daily incidentals — water, sunscreen (buy locally), snacks, soft drinks</div>
+      </div>
+      <div class="brow-price">~€250</div>
+    </div>
+    <div class="btable-total">
+      <div class="btotal-label">Food & Drinks Subtotal</div>
+      <div class="btotal-amt">~€2,890 (~€320/pp)</div>
+    </div>
+  </div>
+
+  <!-- Nightlife -->
+  <div class="budget-table-card reveal">
+    <div class="btable-header" style="background:#6d28d9">🎉 Nightlife (2–3 nights out)</div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Club entry fees — Playa de las Américas
+        <div class="brow-note">€10–20 entry for clubs on Veronicas Strip. Some free before midnight</div>
+      </div>
+      <div class="brow-price">€90–180 group</div>
+    </div>
+    <div class="btable-row">
+      <div class="brow-left">
+        Drinks at bars & clubs (2–3 nights)
+        <div class="brow-note">Beer €3–5, cocktails €7–10. Drinks are genuinely cheap vs. Baltic prices</div>
+      </div>
+      <div class="brow-price">€700–900</div>
+    </div>
+    <div class="btable-total">
+      <div class="btotal-label">Nightlife Subtotal (estimate)</div>
+      <div class="btotal-amt">~€800–1,080 (~€100–120/pp)</div>
+    </div>
+  </div>
+
+  <!-- Grand Total -->
+  <div class="reveal" style="background: linear-gradient(135deg, var(--ocean), #0a2d4a); border-radius: 24px; padding: 36px; color: white; margin-top: 10px;">
+    <div style="display:grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; flex-wrap: wrap;">
+      <div>
+        <div style="font-family: 'Syne', sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; opacity:0.6; margin-bottom:8px;">Grand Total Estimate (9 people)</div>
+        <div style="font-family: 'Bebas Neue', sans-serif; font-size: 3.8rem; letter-spacing:0.04em; color:#ffd87a; line-height:1;">€4,960 – €5,370</div>
+        <div style="font-size:0.85rem; opacity:0.65; margin-top:8px;">Excl. flights · Excl. shopping · Excl. accommodation & transport (already paid)</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-family: 'Syne', sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; opacity:0.6; margin-bottom:8px;">Per Person</div>
+        <div style="font-family: 'Bebas Neue', sans-serif; font-size: 3rem; letter-spacing:0.04em; color:#ffd87a; line-height:1;">~€550–600</div>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.15); margin-top:24px; padding-top:20px; font-size:0.83rem; opacity:0.65; line-height:1.7;">
+      💡 <strong style="opacity:1;">To stay closer to €500/person:</strong> Pack picnics for Teide day · Grab supermarket breakfasts 3–4 mornings · Limit nightlife to 2 nights out · Skip the Teide cable car and enjoy from viewpoints instead — all free.
+    </div>
+  </div>
+
+  <!-- Shopping Note -->
+  <div class="reveal" style="background: #fff8f0; border: 1px solid #fde6c4; border-radius: 16px; padding: 24px; margin-top: 20px;">
+    <div style="font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; color:#c05621; margin-bottom:8px;">🛍️ Shopping — Not Included Above</div>
+    <div style="font-size:0.88rem; color:#5a4020; line-height:1.6;">Shopping is highly personal so it's not budgeted above. Canary Islands have lower VAT (7% vs 21% mainland Spain), so perfume, electronics, alcohol, and tobacco are meaningfully cheaper than home. Tenerife is especially known for duty-free cosmetics, branded clothing, and Canarian products (mojo sauce, aloe vera, local wine, honey rum).</div>
+  </div>
+
+</div>
+</div>
+
+<!-- TIPS -->
+<div class="tips-section">
+<div class="tips-inner">
+  <div class="section-label">Smart Planning</div>
+  <div class="section-title">Practical Tips</div>
+
+  <div class="tips-grid">
+    <div class="tip-card reveal">
+      <div class="tip-icon">🎟️</div>
+      <h4>Book Everything Online</h4>
+      <p>Loro Park, Siam Park, and whale watching all sell out and cost more at the gate. For 9 people, booking online saves €50–80 in total just on entry prices alone. Book at least a week ahead.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.08s">
+      <div class="tip-icon">🌋</div>
+      <h4>Teide Weather Check</h4>
+      <p>The mountain can be cloudy — check forecasts the day before at <em>meteo.es</em>. April is one of the best months for clear skies. If cloud is forecast, swap Day 3 with another day. Night sky conditions need to be clear.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.16s">
+      <div class="tip-icon">👙</div>
+      <h4>Accessibility for All</h4>
+      <p>All main activities are accessible with minimal walking: Loro Park has shaded paths and ample seating, Siam Park has a lazy river and wave pool, Teide viewpoints are short flat walks. Everyone in the group will be comfortable regardless of fitness level.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.24s">
+      <div class="tip-icon">☀️</div>
+      <h4>Sun in April</h4>
+      <p>Average 23–26°C in south Tenerife in April. Genuinely warm and sunny. Bring strong SPF — the Atlantic UV is intense even when it doesn't feel scorching. Reef-safe sunscreen is available everywhere.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.32s">
+      <div class="tip-icon">🚗</div>
+      <h4>Driving in Tenerife</h4>
+      <p>Roads are well-maintained and clearly signed. GPS works well. The TF-1 motorway connects south to north in under an hour. Only Masca road requires care — narrow and steep, but very doable at low speed. Spanish road rules apply.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.40s">
+      <div class="tip-icon">🤿</div>
+      <h4>Snorkeling Split</h4>
+      <p>Non-swimmers have great alternatives: paddleboarding with instructor (no swimming ability needed), glass-bottom kayaking, or simply enjoying the beach bar while swimmers explore. El Puertito near Costa Adeje has gentle waters — great for beginners.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.48s">
+      <div class="tip-icon">🎉</div>
+      <h4>Nightlife: South is Best</h4>
+      <p>Playa de las Américas has the biggest club scene — Veronicas Strip is the epicentre. Drinks are cheap, entry is often free before midnight. Santa Cruz (nights 1–3) is more local and authentic — great tapas bars but quieter clubs.</p>
+    </div>
+    <div class="tip-card reveal" style="transition-delay:0.56s">
+      <div class="tip-icon">📱</div>
+      <h4>Essentials to Pack</h4>
+      <p>EU health card (EHIC) for all group members. Travel insurance if no card. Power adaptors (Spain uses EU plugs — no issue from Latvia). Bring a warm layer for Teide night — it will be cold. Waterproof phone case for water parks.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>Tenerife Group Trip · April 18–25 · 9 People · 2 Cars · 7 Unforgettable Nights</p>
+  <p style="margin-top:8px;">Made with <span>♥</span> — All prices approximate, verify before booking</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+  document.querySelectorAll('.reveal, .day-card').forEach((el, i) => {
+    el.style.transitionDelay = el.classList.contains('day-card') ? `${(i % 3) * 0.05}s` : '';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
